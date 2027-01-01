@@ -4,12 +4,18 @@ ISeeYou-Replay-FlashBack | Copyright and use terms
 
 Copyright (c) 2027 MCFKLXP2. All rights reserved.
 
-These terms cover only new, original material owned by MCFKLXP2 and
-first published under these terms in this repository. This includes the
-original text of the English and Chinese guides, and any original code
-published under these terms. They do not cover the upstream project or
-third-party material. A more specific license supplied by the relevant
-rights holder for a particular file or release takes precedence.
+These terms cover only original material owned by MCFKLXP2 and first
+published under these terms in this repository. For the 2.3.0 suite,
+this includes the original contributions to the following components:
+
+  * inventory/    - ISeeYou 2.3.0 integration and additions
+  * ReplayBridge/ - ReplayBridge 1.2.0 converter, GUI and Linux CLI
+  * ICUViewer/    - ICUViewer 1.3.0 Fabric client mod
+
+Original documentation, resources, tests and build scripts by MCFKLXP2
+are also covered. No rights are claimed in upstream or third-party
+material. A more specific license supplied by the relevant rights holder
+for a particular file or release takes precedence.
 
 You may read this material and link to the official repository. Except as
 provided in section 2, prior written permission from MCFKLXP2 is required
@@ -40,5 +46,12 @@ those components is claimed. Section 1 does not restrict rights granted
 for upstream or third-party material, including where it is contained in
 a mixed file. This notice does not revoke rights previously granted for
 earlier versions.
+
+The Kotlin recorder under src/ is the upstream 2.1.0 baseline. For
+third-party notices see also:
+  inventory/src/main/resources/META-INF/NOTICE.txt
+  ReplayBridge/NOTICE.txt
+  ReplayBridge/vendor/ (including the license notices in source files)
+  ReplayBridge/linux/licenses/
 
 Official repository: https://github.com/MCFKLXP2/ISeeYou-Replay-FlashBack

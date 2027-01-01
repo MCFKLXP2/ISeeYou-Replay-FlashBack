@@ -1,0 +1,25 @@
+#pragma code_page(65001)
+101 ICON "src\\bridge.ico"
+1 24 "src\\app.manifest"
+102 RCDATA "src\\inventory.html"
+1 VERSIONINFO
+ FILEVERSION 1,2,0,0
+ PRODUCTVERSION 1,2,0,0
+ FILEOS 0x40004
+ FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "映迹 · MCPR 转 Flashback"
+   VALUE "FileVersion", "1.2.0"
+   VALUE "ProductName", "ReplayBridge"
+   VALUE "ProductVersion", "1.2.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+   VALUE "Translation", 0x804, 1200
+ END
+END

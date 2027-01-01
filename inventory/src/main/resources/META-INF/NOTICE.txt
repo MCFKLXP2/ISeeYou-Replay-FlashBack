@@ -1,0 +1,5 @@
+This modified ISeeYou distribution includes Lightbend Config 1.4.3.
+https://github.com/lightbend/config — Apache License 2.0 (LICENSE-config.txt).
+Upstream ISeeYou: MC-XiaoHei, MIT license (LICENSE-ISeeYou.txt).
+Original contributions by MCFKLXP2: all rights reserved (LICENSE-MCFKLXP2.txt).
+Changes: Bukkit lifecycle, integrated inventory, replay publication and reload.

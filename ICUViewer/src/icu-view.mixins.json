@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "package": "icu.view.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "Frame",
+    "Chat",
+    "Local",
+    "Keys",
+    "Rows"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "minVersion": "0.8"
+}

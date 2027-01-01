@@ -1,0 +1,13 @@
+# 最终录像格式：replay = ReplayMod 的 .mcpr（默认）；flashback = Flashback 的 .zip。
+format: replay
+# 修改后执行 /icu reload（控制台也可用 icutrack reload），或重启。录制中的镜头在封包后按新格式发布。
+# 转 Flashback 需要ReplayBridge 1.2.0 或兼容版本。Ubuntu 下设为 ReplayBridge 并赋予执行权限。
+# 背包物品为起点（不算嵌套），外盒内部保留 3 层；第 4 层及 custom_data 不录入。
+converter: ReplayBridge.exe
+# 自动检查此插件的 tmp/ 和服务器 replay/ 下的 .tmp。仅恢复已停止的完整数据，不覆盖旧文件。
+recover-tmp: true
+# 额外只隐藏参数的命令（不带斜线）；常见登录、注册、改密、验证码等始终隐藏。
+private-commands: [pin, verify, email, code, link, token, password]
+# 以下记录仅写入跟拍档案，不在实服聊天框广播。录像含私人信息，只交给有权复核的人。
+record-commands: true
+eternal-chest: true

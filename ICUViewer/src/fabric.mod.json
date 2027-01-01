@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "icu_replay_viewer",
+  "version": "1.3.0",
+  "license": "LicenseRef-MCFKLXP2-All-Rights-Reserved",
+  "name": "映迹 · 回放审查",
+  "description": "ICUInventory replay-only audit chat, full inventory and EternalChest viewer",
+  "environment": "client",
+  "mixins": [
+    "icu-view.mixins.json"
+  ],
+  "depends": {
+    "java": ">=21",
+    "minecraft": ">=1.21 <1.22",
+    "fabricloader": ">=0.16.0"
+  }
+}

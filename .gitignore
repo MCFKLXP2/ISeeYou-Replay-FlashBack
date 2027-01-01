@@ -121,3 +121,33 @@ runs/
 
 # Avoid ignoring libs jar
 !libs/*.jar
+
+# Build caches, local inputs and private replay data
+.gradle-local/
+.work/
+dist/
+__pycache__/
+*.pyc
+*.exe
+*.obj
+*.pdb
+*.dll
+*.tmp
+*.mcpr
+*.tmcpr
+*.jsonl
+*.tar
+*.7z
+*.gz
+cp.txt
+replay/
+replay_recordings/
+logs/
+world/
+world_nether/
+world_the_end/
+server.properties
+.env
+.env.*
+*.pem
+*.key

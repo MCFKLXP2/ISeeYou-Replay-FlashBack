@@ -1,0 +1,31 @@
+import java.security.MessageDigest
+plugins { id 'java' }
+version = '2.3.0'
+repositories { mavenCentral() }
+configurations { embedded }
+def leaves = file(providers.gradleProperty('leavesHome').get())
+def server = new File(leaves, 'versions/1.21.8/leaves-1.21.8.jar')
+if (!server.isFile()) throw new GradleException('Supply an initialized Leaves 1.21.8 directory via -LeavesHome')
+dependencies {
+    embedded 'com.typesafe:config:1.4.3'
+    implementation files(configurations.embedded)
+    compileOnly files(server)
+    compileOnly fileTree(new File(leaves, 'libraries')) { include '**/*.jar' }
+}
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+jar {
+    archiveBaseName = 'ISeeYou'
+    manifest { attributes('paperweight-mappings-namespace':'mojang') }
+    from({ zipTree(configurations.embedded.singleFile) }) { include "com/typesafe/config/**" }
+    from('../notices/ISeeYou-MIT.txt') { into 'META-INF'; rename { 'LICENSE-ISeeYou.txt' } }
+    from('../LICENSE') { into 'META-INF'; rename { 'LICENSE-MCFKLXP2.txt' } }
+    doFirst {
+        def digest = MessageDigest.getInstance('SHA-256').digest(configurations.embedded.singleFile.bytes).encodeHex().toString()
+        if (digest != '8ada4c185ce72416712d63e0b5afdc5f009c0cdf405e5f26efecdf156aa5dfb6') throw new GradleException('Unexpected config 1.4.3 artifact')
+    }
+}

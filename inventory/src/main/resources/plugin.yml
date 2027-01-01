@@ -1,0 +1,34 @@
+name: ISeeYou
+version: 2.3.0
+main: cn.xor7.icu.inventory.ICUInventory
+api-version: '1.21'
+authors: [MC_XiaoHei, ICUInventory]
+description: Leaves follow recording and replay audit (Bukkit lifecycle)
+softdepend: [MCFKLXP2_EternalChest, GrimAC, LightAntiCheat, Matrix, Negativity, Spartan, Themis, Vulcan]
+commands:
+  icu:
+    usage: /icu reload
+    permission: icu.reload
+  instantreplay:
+    usage: /instantreplay [player]
+    permission: icu.instantreplay
+  photographer:
+    usage: /photographer list | /photographer create <name> [x y z [world]] | /photographer remove <name>
+  icutrack:
+    usage: /icutrack start <player> <camera> | /icutrack stop <camera> | /icutrack reload
+    permission: icuinventory.console
+permissions:
+  icu.reload:
+    default: op
+  icu.instantreplay:
+    default: op
+  icu.instantreplay.player:
+    default: op
+  icu.photographer.list:
+    default: op
+  icu.photographer.create:
+    default: op
+  icu.photographer.remove:
+    default: op
+  icuinventory.console:
+    default: op

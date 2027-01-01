@@ -1,0 +1,7 @@
+# Keep embedded HTML and bundled sources byte-stable across checkouts.
+ReplayBridge/src/inventory.html text eol=lf
+ReplayBridge/vendor/** -text
+ReplayBridge/linux/licenses/** -text
+ReplayBridge/src/bridge.ico binary
+ReplayBridge/build.cmd text eol=crlf
+notices/ISeeYou-MIT.txt text eol=lf
