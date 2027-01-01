@@ -10,6 +10,8 @@ ISeeYou（ICU）在 Leaves 服务端录制玩家的游戏数据包和背包变�
 | [ReplayBridge 1.2.0](./ReplayBridge/) | 将 `.mcpr` 转为 Flashback `.zip`，提供 Windows 图形界面和命令行、Linux 命令行。 |
 | [ICUViewer 1.3.0](./ICUViewer/) | Fabric 客户端模组，回放时以只读方式查看物品和容器。 |
 
+> **EternalChest（ETC，无尽背包）** 是 MCFKLXP2 另行开发的独立插件，暂不公开。ISeeYou 仅提供可选的 ETC 联动功能，不包含该插件本身。
+
 **源码公开可见，不代表授权二次开发。** MCFKLXP2 对上述组件中的原创部分保留所有权利。详见[使用条款](./LICENSE)与[上游 MIT 声明](./notices/ISeeYou-MIT.txt)。
 
 ## 录制第一段回放

@@ -10,6 +10,8 @@ Record a player on a Leaves server, open the replay in [ReplayMod](https://www.r
 | [ReplayBridge 1.2.0](./ReplayBridge/) | Converts `.mcpr` to Flashback `.zip`. Windows GUI/CLI and Linux CLI. |
 | [ICUViewer 1.3.0](./ICUViewer/) | Fabric client mod for read-only inventory inspection during playback. |
 
+> **EternalChest (ETC)** is a separate plugin developed by MCFKLXP2. It is not currently available to the public. ISeeYou offers optional integration with ETC but does not include the plugin itself.
+
 **Source available, not an open-source license for the additions.** MCFKLXP2 reserves all rights in the original contributions to these components. See [terms](./LICENSE) and the [upstream MIT notice](./notices/ISeeYou-MIT.txt).
 
 ## Record your first replay
